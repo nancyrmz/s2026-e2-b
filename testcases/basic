@@ -1,0 +1,7 @@
+INSERT 1 init
+INSERT 2 shell
+INSERT 3 vim
+PRINT
+REMOVE 2
+FIND 3
+SIZE

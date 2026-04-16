@@ -1,0 +1,4 @@
+outputs/*
+bin/scheduler.o
+bin/scheduler
+.idea/

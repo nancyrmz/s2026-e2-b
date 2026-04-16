@@ -1,0 +1,18 @@
+INSERT 1 init
+INSERT 2 kthreadd
+INSERT 3 rcu_gp
+INSERT 4 rcu_par
+INSERT 5 slub_flush
+INSERT 6 netns
+INSERT 7 kworker
+INSERT 8 mm_percpu
+INSERT 9 rcu_tasks
+INSERT 10 ksoftirqd
+PRINT
+SIZE
+INSERT 11 overflow
+REMOVE 5
+REMOVE 6
+PRINT
+INSERT 12 newproc
+SIZE
